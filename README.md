@@ -21,17 +21,18 @@ The repository is organized into different topics to make learning and navigatio
 
 | No. | Topic | What You Will Learn |
 |---|---|---|
-| 01 | [Bit Manipulation](./Bit%20Manipulation/) | Binary numbers and bitwise operations |
-| 02 | Arrays | Array operations and problem-solving |
-| 03 | Strings | String manipulation and processing |
-| 04 | Searching | Techniques to find elements |
-| 05 | Sorting | Different sorting algorithms |
-| 06 | Recursion | Solving problems using recursive functions |
-| 07 | Linked Lists | Working with linked data structures |
-| 08 | Stacks and Queues | Understanding linear data structures |
-| 09 | Trees | Tree structures and traversals |
-| 10 | Graphs | Graph representations and traversal |
-| 11 | Dynamic Programming | Solving overlapping subproblems efficiently |
+| 01 | [Bit Manipulation](./DSA%20Challenge%20using%20C/Bit%20Manipulation/) | Binary numbers and bitwise operations |
+| 02 | [Math & Number Theory](./DSA%20Challenge%20using%20C/Math%20%26%20Number%20Theory/) | Prime numbers, divisibility and mathematical techniques |
+| 03 | [Arrays](./DSA%20Challenge%20using%20C/Arrays/) | Array operations and problem-solving |
+| 04 | [Strings](./DSA%20Challenge%20using%20C/Strings/) | String manipulation and processing |
+| 05 | [Searching](./DSA%20Challenge%20using%20C/Searching/) | Techniques to find elements |
+| 06 | [Sorting](./DSA%20Challenge%20using%20C/Sorting/) | Different sorting algorithms |
+| 07 | [Recursion](./DSA%20Challenge%20using%20C/Recursion/) | Solving problems using recursive functions |
+| 08 | [Linked Lists](./DSA%20Challenge%20using%20C/Linked%20Lists/) | Working with linked data structures |
+| 09 | [Stacks and Queues](./DSA%20Challenge%20using%20C/Stacks%20and%20Queues/) | Understanding linear data structures |
+| 10 | [Trees](./DSA%20Challenge%20using%20C/Trees/) | Tree structures and traversals |
+| 11 | [Graphs](./DSA%20Challenge%20using%20C/Graphs/) | Graph representations and traversal |
+| 12 | [Dynamic Programming](./DSA%20Challenge%20using%20C/Dynamic%20Programming/) | Solving overlapping subproblems efficiently |
 
 ## 🧩 Problem Sources
 
