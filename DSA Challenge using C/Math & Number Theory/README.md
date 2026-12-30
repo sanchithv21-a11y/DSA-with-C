@@ -84,10 +84,10 @@ For `n = 10`, the prime numbers are:
 
 ## 🧩 3. Problems Solved
 
-| No. | Problem | Platform |
-|---|---|---|
-| 1 | Count Primes | LeetCode 204 |
-
+| No. | Problem | Platform | Solution |
+|---|---|---|---|
+| 1 | Count Primes | LeetCode 204 | [View](./204-count-primes.md) |
+| 2 | Palindrome Number | LeetCode 9 | [View](./9-palindrome-number.md) |
 ## 🔍 4. What I Learned
 
 - Understanding prime numbers and their properties.
