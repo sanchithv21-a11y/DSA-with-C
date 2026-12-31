@@ -1,6 +1,6 @@
 # 🌐 Graphs – Data Structures and Algorithms in C
 
-Welcome to the Math & Number Theory section of my DSA journey using C!
+Welcome to the Graphs section of my DSA journey using C!
 
 This folder contains my implementations and solutions to **Graph-based Data Structures and Algorithms (DSA) problems** using the C programming language.
 
