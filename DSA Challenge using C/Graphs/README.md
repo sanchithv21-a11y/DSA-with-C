@@ -72,14 +72,6 @@ Through these problems, I aim to:
 6. Analyze time and space complexity.
 7. Improve logical thinking and problem-solving abilities.
 
-## 📈 Progress Tracker
-
-- [x] LeetCode 133 – Clone Graph
-- [ ] More graph traversal problems
-- [ ] Graph representation problems
-- [ ] Shortest path algorithms
-- [ ] Advanced graph algorithms
-
 ---
 
 **🚀 Learning Data Structures and Algorithms one problem at a time, using C.**
