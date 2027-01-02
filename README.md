@@ -29,7 +29,7 @@ The repository is organized into different topics to make learning and navigatio
 | 06 | [Sorting](./DSA%20Challenge%20using%20C/Sorting/) | Different sorting algorithms |
 | 07 | [Recursion](./DSA%20Challenge%20using%20C/Recursion/) | Solving problems using recursive functions |
 | 08 | [Linked Lists](./DSA%20Challenge%20using%20C/Linked%20Lists/) | Working with linked data structures |
-| 09 | [Stacks and Queues](./DSA%20Challenge%20using%20C/Stacks%20and%20Queues/) | Understanding linear data structures |
+| 09 | [Stacks and Queues](./DSA%20Challenge%20using%20C/Stacks%20and%20Queues/) | Stack operations, queue operations, nested loops and Monotonic Stack concepts |
 | 10 | [Trees](./DSA%20Challenge%20using%20C/Trees/) | Tree structures and traversals |
 | 11 | [Graphs](./DSA%20Challenge%20using%20C/Graphs/) | Graph representations and traversal |
 | 12 | [Dynamic Programming](./DSA%20Challenge%20using%20C/Dynamic%20Programming/) | Solving overlapping subproblems efficiently |
@@ -53,6 +53,7 @@ Whenever possible, each problem includes:
 4. 💻 **C Implementation** – The actual code.
 5. ⏱️ **Time Complexity** – How execution time grows with input size.
 6. 💾 **Space Complexity** – How much extra memory is used.
+7. 🧠 **Important Concepts** – Explanation of the DSA concepts used.
 
 ## 📈 My Learning Progress
 
@@ -64,6 +65,7 @@ This repository will grow as I learn and solve more problems.
 | Programming Language | C |
 | Main Focus | DSA and Problem-Solving |
 | Documentation | Beginner-Friendly Explanations |
+| Learning Approach | Understand, Implement and Optimise |
 
 ## 🤝 For Beginners
 

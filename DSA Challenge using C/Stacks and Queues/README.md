@@ -32,6 +32,8 @@ The first element inserted is the first element removed.
 - 👀 Front – Access the first element.
 - 🔍 isEmpty – Check whether the queue is empty.
 
+---
+
 ## 2. 🧠 Important Concepts
 
 | Concept | Description |
@@ -45,12 +47,22 @@ The first element inserted is the first element removed.
 | Top | Tracks the top position of a stack |
 | Front | Tracks the front position of a queue |
 | Rear | Tracks the rear position of a queue |
+| Brute Force | Examining possible elements systematically |
+| Nested Loops | Placing one loop inside another |
+| Next Greater Element | First greater element to the right |
+| Monotonic Stack | A stack that maintains elements in a particular order |
+| `break` | Immediately terminates the current loop |
+
+---
 
 ## 3. 💻 Problems Solved
 
 | No. | Problem | Platform | Difficulty | Solution |
 |---|---|---|---|---|
 | 1 | Remove All Adjacent Duplicates in String II | LeetCode 1209 | Medium | [View](./1209-remove-all-adjacent-duplicates-in-string-ii.md) |
+| 2 | Next Greater Element I | LeetCode 496 | Easy | [View](./496-next-greater-element-i.md) |
+
+---
 
 ## 4. 🎓 What I Learned
 
@@ -61,18 +73,31 @@ The first element inserted is the first element removed.
 - 📌 Tracking consecutive character occurrences.
 - 📌 Removing elements using stack operations.
 - 📌 Using an input string as an in-place stack.
+- 📌 Understanding the Next Greater Element problem.
+- 📌 Searching for elements across two arrays.
+- 📌 Implementing brute-force solutions using nested loops.
+- 📌 Finding the first greater element to the right.
+- 📌 Using `break` to terminate loops efficiently.
+- 📌 Understanding dynamic memory allocation using `malloc()`.
+- 📌 Learning the basics of Monotonic Stacks.
+
+---
 
 ## 5. 👨‍💻 Programming Language
 
 All solutions in this folder are implemented using **C**.
+
+---
 
 ## 6. 🎯 Learning Goals
 
 - Understand Stack and Queue implementations.
 - Practise problems involving strings and arrays.
 - Learn how to apply stacks to real DSA problems.
+- Understand and implement Monotonic Stack techniques.
+- Explore Next Greater Element and similar stack-based problems.
 - Improve problem-solving and logical thinking.
-- Explore applications of stacks and queues.
+- Learn to optimise brute-force solutions.
 
 ---
 
